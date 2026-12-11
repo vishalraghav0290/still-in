@@ -33,8 +33,9 @@ export function calculateAttendance(guests) {
   }
 
   const counts = { confirmed: 0, waiting: 0, declined: 0 }
-  const results = guests.map(({ id, name, reply }) => {
-    const status = statusOf(byId.get(id))
+  const results = guests.map(guest => {
+    const { id, name, reply } = guest
+    const status = statusOf(guest)
     counts[status]++
     const other = byId.get(reply?.dependsOn)
     let reason = ''
