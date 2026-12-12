@@ -2,6 +2,8 @@
 
 A small RSVP app for plans where one person's answer depends on someone else. If Alex is driving Maya and Sam to dinner, Alex cancelling changes the headcount even though neither rider has edited their reply.
 
+[Download the 32-second dinner demo (MP4)](https://github.com/vishalraghav0290/still-in/raw/refs/heads/main/docs/dinner-demo.mp4) · [Try it yourself](#60-second-dinner-demo)
+
 ![Pasta Night after Alex cancels. Jamie is confirmed, Maya and Sam are waiting on Alex, and Alex has declined.](docs/dinner.png)
 
 ## Run locally
@@ -117,6 +119,6 @@ npm run build
 - Each plan supports up to 100 distinct guest names. Dates and times are local event details without time-zone conversion. Demo plans stay in MongoDB.
 - The automatic MongoDB download requires internet access and a supported platform. Supply MongoDB URIs if the binary is unavailable.
 
-The screenshot above is a real Chromium capture of the saved dinner plan. The dinner illustration was generated for this project. Icons come from Lucide. Bricolage Grotesque and DM Sans are served locally via Fontsource.
+The screenshot and [captioned demo](docs/dinner-demo.mp4) show the app running in Chromium against MongoDB. The demo follows real guest links and reloads the host page after the second edit. The dinner illustration was generated for this project. Icons come from Lucide. Bricolage Grotesque and DM Sans are served locally via Fontsource.
 
 [Code0 session record and independent checks](docs/code0.md)
